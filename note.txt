@@ -26,3 +26,5 @@ font family អាចប្រើប្រាស់បាន៣ប្រភេ�
 ១.​Local Font = Font ដែលមានស្រាប់ក្នុងម៉ាសុីនស្រាប់។
 ២.​​​​Network Font = ប្រើ​ Font ពី Internet។
 ៣.Download Font = Download font ពី Internet
+https://somethea19.github.io/sale_book_web/
+https://github.com/Somethea19/sale_book_web
