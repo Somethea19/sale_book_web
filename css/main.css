@@ -1,0 +1,76 @@
+/* Category menu */
+.categories-menu {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    justify-content: center;
+}
+
+.categories-menu li a {
+    text-decoration: none;
+    color: black;
+    padding: 5px 10px;
+}
+
+.categories-menu li a:hover {
+    background-color: #f0f0f0;
+}
+
+.categories {
+    margin: 15px 40px;
+}
+
+/* Books section */
+.books {
+    width: 100%;
+    padding: 20px 40px;
+    display: none;
+}
+
+#popular {
+    display: block;
+}
+
+.books:target {
+    display: block;
+}
+
+#popular:target ~ #new-release,
+#popular:target ~ #best-seller,
+#new-release:target ~ #popular,
+#new-release:target ~ #best-seller,
+#best-seller:target ~ #popular,
+#best-seller:target ~ #new-release {
+    display: none;
+}
+
+.books-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Book cards */
+.book {
+    width: 15%;
+    min-width: 100px;
+    max-width: 150px;
+    height: 220px;
+    overflow: hidden;
+}
+
+.book img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.row1,
+.row2 {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+}

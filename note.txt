@@ -1,0 +1,28 @@
+ខ្នាត (Unit) នៅក្នុង CSS ចែកចេញជា ២ ប្រភេទ៖
+
+1. មិនប្រែប្រួល
+    cm = centimeter 
+    mm = millimeter (1mm = 0.1cm)
+    in = inches     (1in = 2.54cm)
+    px = pixel      (96px = 2.54cm = 1in)
+    pt = point      (72pt = 2.54cm)
+    pc = pica       (1pc  = 12pt)
+
+2. ប្រែប្រួល
+    % = ទំហំជាភាគរយធៀបទៅនឹង Parent
+    vh = viewport height ទំហំទៅតាមកម្ពស់របស់ screen, (100vh = full screen height)
+    vw = viewport width ទំហំទៅតាម (width) របស់ screen, (100vw = full screen width)
+    vmin = ទំហំចាប់ទៅតាមប្រវែងដែលតូចជាង
+            Example: width  < height => vmin ចាប់តាម width
+                     height < width  => vmin ចាប់តាម height
+    vmax = ទំហំចាប់ទៅតាមប្រវែងដែលធំជាង
+            Example: width  > height => vmax ចាប់តាម width
+                     height > width  => vmax ចាប់តាម height
+    em  = ចាប់តាមទំហំអក្សរ M របស់ Parent
+    rem = ចាប់តាមទំហំអក្សរ M របស់​ Root (CSS ដើម) ជា Global
+    ex  = ចាប់តាមទំហំអក្សរ X 
+    ch  = ចាប់តាមទំហំលេខ សូន្យ ផ្ដេក
+font family អាចប្រើប្រាស់បាន៣ប្រភេទ
+១.​Local Font = Font ដែលមានស្រាប់ក្នុងម៉ាសុីនស្រាប់។
+២.​​​​Network Font = ប្រើ​ Font ពី Internet។
+៣.Download Font = Download font ពី Internet

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In - Sell Book</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/auth.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav-bar">
+        <a href="index.html" class="logo">SellBook</a>
+        <ul class="nav-link">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <ul class="log-sign">
+          <li><a href="signin.html">Sign In</a></li>
+          <li><a href="login.html">Log In</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="auth-container">
+        <div class="auth-box">
+          <h1>Create Account</h1>
+          <p class="auth-subtitle">Join us to start your reading journey</p>
+          
+          <form class="auth-form">
+            <div class="form-group">
+              <label for="signin-name">Full Name</label>
+              <input type="text" id="signin-name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="signin-email">Email</label>
+              <input type="email" id="signin-email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="signin-password">Password</label>
+              <input type="password" id="signin-password" name="password" required>
+            </div>
+            <div class="form-group">
+              <label for="signin-confirm">Confirm Password</label>
+              <input type="password" id="signin-confirm" name="confirm-password" required>
+            </div>
+            <button type="submit" class="auth-btn">Sign In</button>
+          </form>
+          
+          <p class="auth-link">Already have an account? <a href="login.html">Log In</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container">
+      <p>&copy; 2024 SellBook. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
+

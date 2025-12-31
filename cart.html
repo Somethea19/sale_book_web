@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart - Sell Book</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav-bar">
+        <a href="index.html" class="logo">SellBook</a>
+        <ul class="nav-link">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <ul class="log-sign">
+          <li><a href="signin.html">Sign In</a></li>
+          <li><a href="login.html">Log In</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="page-header">
+        <h1>Shopping Cart</h1>
+      </section>
+
+      <div class="cart-content">
+        <div class="cart-items">
+          <div class="cart-item">
+            <img src="photo/18668059.jpg" alt="Book cover">
+            <div class="item-info">
+              <h3>Book Title 1</h3>
+              <p>By Author Name</p>
+              <p class="item-price">$19.99</p>
+            </div>
+            <div class="item-quantity">
+              <label>Qty:</label>
+              <input type="number" value="1" min="1">
+            </div>
+            <div class="item-total">
+              <p>$19.99</p>
+              <button class="remove-btn">Remove</button>
+            </div>
+          </div>
+
+          <div class="cart-item">
+            <img src="photo/30257963.jpg" alt="Book cover">
+            <div class="item-info">
+              <h3>Book Title 2</h3>
+              <p>By Author Name</p>
+              <p class="item-price">$24.99</p>
+            </div>
+            <div class="item-quantity">
+              <label>Qty:</label>
+              <input type="number" value="2" min="1">
+            </div>
+            <div class="item-total">
+              <p>$49.98</p>
+              <button class="remove-btn">Remove</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-summary">
+          <h2>Order Summary</h2>
+          <div class="summary-row">
+            <span>Subtotal:</span>
+            <span>$69.97</span>
+          </div>
+          <div class="summary-row">
+            <span>Shipping:</span>
+            <span>$5.00</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total:</span>
+            <span>$74.97</span>
+          </div>
+          <button class="checkout-btn">Proceed to Checkout</button>
+          <a href="shop.html" class="continue-shopping">Continue Shopping</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      <p>&copy; 2024 SellBook. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
+
